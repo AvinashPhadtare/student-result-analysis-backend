@@ -54,7 +54,7 @@ def get_total_marks(data):
 def get_percentage(data):
     data = _prepare_student_data(data)
 
-       return data[["roll_no", "name", "DSP", "DMS", "DTE", "SML", "DST", "Total", "percentage"]]
+    return data[["roll_no", "name", "DSP", "DMS", "DTE", "SML", "DST", "Total", "percentage"]]
 
 # -----------------------------------------------------------------------
 # Assign grade based on percentage
