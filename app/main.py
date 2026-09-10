@@ -10,7 +10,7 @@ app = FastAPI(title="Student Result Analysis API")
 # Without this, the browser blocks every request from the frontend.
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],   # tighten this to your actual frontend URL once deployed
+    allow_origins=["https://student-result-analysis-frontend.vercel.app"],
     allow_methods=["*"],
     allow_headers=["*"],
 )
